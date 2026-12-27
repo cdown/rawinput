@@ -17,7 +17,7 @@ targets = ["x86_64-pc-windows-msvc", "i686-pc-windows-msvc"]
 all-features = true
 
 [target.'cfg(windows)'.dependencies]
-windows = { version = "0.62.2", default-features = false, features = [
+windows = { version = "0.101.0", default-features = false, features = [
     "std",
     "Win32_Devices_HumanInterfaceDevice",
     "Win32_Foundation",
