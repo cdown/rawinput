@@ -3,7 +3,6 @@ name = "rawinput"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"
-publish = false
 description = "Read Windows raw input on an existing window from safe Rust"
 documentation = "https://docs.rs/rawinput"
 readme = "README.md"
