@@ -31,8 +31,9 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - uses: dtolnay/rust-toolchain@1.88.0
+      - uses: dtolnay/rust-toolchain@master
         with:
+          toolchain: 1.88.0
           targets: x86_64-pc-windows-msvc, i686-pc-windows-msvc
       - run: cargo check --locked --all-targets --all-features --target x86_64-pc-windows-msvc
       - run: cargo check --locked --all-targets --all-features --target i686-pc-windows-msvc
